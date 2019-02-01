@@ -1,8 +1,8 @@
 ## Exercise 1 - Modify Hello World
 1. Start point is the hello_world.py app created in the previous Exercise 1
 1. Add another question for the user - 'What is your Date of Birth'
-1. After the 'Hello <your name> ' add more output to say 'You are <age> years old today'
-1. If the current date is the user's birthday display the message 'Happy Birthday <name>!'
+1. After the 'Hello [your name] ' add more output to say 'You are [age] years old today'
+1. If the current date is the user's birthday display the message 'Happy Birthday [name]!'
 
 **Notes**
 * Include a readme.txt or document within the folder if instructions are required on how to test
@@ -13,7 +13,7 @@
 1. Rename the module shoppingdays_till_xmas.py
 1. Add more code in order to calculate and show how much the user needs to save each month in order to reach a set target amount
 1. Add a user prompt to get them to enter the amount they are aiming to save 
-1. Calculate and display the required monthly amount that needs to be saved after the previous days to christmas message, for example - 'You will need to start saving é<amount> each month to have é<target amount> for Christmas.'
+1. Calculate and display the required monthly amount that needs to be saved after the previous days to Christmas message, for example - 'You will need to start saving é[amount] each month to have é[target amount] for Christmas.'
 
 **Notes**
 * Assume that the savings total needs to be read for the next Cyber Monday
