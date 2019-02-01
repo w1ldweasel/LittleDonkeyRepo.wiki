@@ -6,6 +6,8 @@
 1. 'Hello World'  'Hello <your name>'
 
 **Notes**
+* You will need to ask the repo owner to add your github account name to this repo as a collaborator
+* Check your email used for this Github account for the invitation to join and follow the instructions to join
 * If you haven't already, set up your own folder on this repository
 * git push up your file named 'hello_world.py' or similar and notify your instructor its been done
 * Include a readme.txt or document within the folder if instructions are required on how to test
@@ -14,7 +16,7 @@
 ## Exercise 2 - Update daystilxmas.py
 1. Copy the existing daystilxmas.py module from the /w1ldweasel folder to your one to work on
 1. Run and review the code
-1. Remove the existing hardcoding of the date of Christmas so that Christmas is defined by using the functions from the appropriate Python library so that it works any year without further modification
+1. Remove the existing hardcoding of the date of Christmas so that Christmas is defined by using the functions from the appropriate Python function so that it works any year without further modification
 
 **Notes**
 * Check your final changes into your local github and push it up to this repository. Email the instructor when complete.
