@@ -7,7 +7,7 @@
 
 **Notes**
 * You will need to ask the repo owner to add your github account name to this repo as a collaborator
-* Check your email used for this Github account for the invitation to join and follow the instructions to join
+* Check your email used for this Github account for the invitation and follow the instructions to join
 * If you haven't already, set up your own folder on this repository
 * git push up your file named 'hello_world.py' or similar and notify your instructor its been done
 * Include a readme.txt or document within the folder if instructions are required on how to test
