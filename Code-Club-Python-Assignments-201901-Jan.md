@@ -18,3 +18,16 @@
 
 **Notes**
 * Check your final changes into your local github and push it up to this repository. Email the instructor when complete.
+
+***
+## Exercise 3 - Review and modify game_numbers.py
+1. Copy the existing game_numbers.py module from the /w1ldweasel folder to your one to work on
+1. Run and review the code
+1. The user has two choices of game to play
+1. The coding on how numbers are generated for the games is different
+1. Comment on why they are different and which one is superior and why. Save the comments in a text file in our folder with the name game_numbers_comment.txt
+1. For your chosen superior approach, implement that for the other game so both use the same method to generate numbers
+1. The numbers that are output are not sorted, use the appropriate method to sort the list in ascending order
+
+**Notes**
+* Check your final changes into your local github and push it up to this repository. Email the instructor when complete.
