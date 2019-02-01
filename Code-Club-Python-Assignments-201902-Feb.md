@@ -5,7 +5,7 @@
 1. If the current date is the user's birthday display the message 'Happy Birthday [name]!'
 
 **Notes**
-* Include a readme.txt or document within the folder if instructions are required on how to test
+
 
 ***
 ## Exercise 2 - Change daystilxmas.py
@@ -36,4 +36,4 @@
 **Notes**
 * Have a defined project by 20 Feb
 If you don't have one by this date one will be assigned for you to work on
-Target date to start is 20 Feb, completion date is 15 Mar
+target date to start is 20 Feb, completion date is 15 Mar
