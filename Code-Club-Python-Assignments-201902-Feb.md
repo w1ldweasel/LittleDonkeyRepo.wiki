@@ -1,7 +1,7 @@
 ## Exercise 1 - Modify Hello World
 1. Start point is the hello_world.py app created in the previous Exercise 1
-1. Add another question for the user - 'What is your Date of Birth'
-1. After the 'Hello [your name] ' add more output to say 'You are [age] years old today'
+1. Add another question for the user - 'What is your Date of Birth?'
+1. After the 'Hello [your name]' message add more output to say 'You are [age] years old today'
 1. If the current date is the user's birthday display the message 'Happy Birthday [name]!'
 
 **Notes**
