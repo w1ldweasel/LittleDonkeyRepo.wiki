@@ -27,3 +27,13 @@
 
 **Notes**
 * Set up different files, one for lotto and one for euromillions
+
+***
+## Exercise 4 - Personal project
+1. Think of a personal project that you'd like to implement in Python
+1. This should be something that builds upon and be more challenging than the exercises that you've undertaken
+
+**Notes**
+* Have a defined project by 20 Feb
+If you don't have one by this date one will be assigned for you to work on
+Target date to start is 20 Feb, completion date is 15 Mar
