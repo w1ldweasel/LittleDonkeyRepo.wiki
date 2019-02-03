@@ -11,7 +11,7 @@
 ## Exercise 2 - Change daystilxmas.py
 1. Start point is the daystilxmas.py module created in the previous Exercise 2
 1. Rename the module shoppingdays_till_xmas.py
-1. If you haven't already done this modify the code for the current date displayed format to NN MMM CCYY, e.g. 5 Feb 2019
+1. If you haven't already done this modify the code for the current displayed date format to DD MMM CCYY, e.g. 5 Feb 2019
 1. Add more code in order to calculate and show how much the user needs to save each month in order to reach a set target amount
 1. Add a user prompt to get them to enter the amount they are aiming to save 
 1. Calculate and display the required monthly amount that needs to be saved after the previous days to Christmas message, for example - 'You will need to start saving é[amount] each month to have é[target amount] for Christmas.'
@@ -22,9 +22,10 @@
 ***
 ## Exercise 3 - Improve game_numbers.py
 1. Run the program as a loop so that the game will continue until the user hits a letter you've set as the quit or exit choice
-1. Add input validation so that the user entering different letters does not break the program
+1. Simplify the message to the user to ask for one type of case only 'l' or 'e' / 'L' or 'E'. If they use a different case for these letters the program can handle it and recognise the user selection. 
+1. Add input validation so that the user entering different letters from 'l' or 'e' or your quit letter does not break the program
 1. For each set of number generated ask the user if they want to save it to file
-1. When the response is 'Y' or 'y' add the current date and that number set to a file 'lotto_numbers.txt'
+1. When the response is 'Y' or 'y' add the current date and that number set as a new line to a file 'lotto_numbers.txt'
 
 **Notes**
 * Set up different files, one for lotto and one for euromillions
@@ -35,6 +36,4 @@
 1. This should be something that builds upon and be more challenging than the exercises that you've undertaken
 
 **Notes**
-* Have a defined project by 20 Feb
-If you don't have one by this date one will be assigned for you to work on
-target date to start is 20 Feb, completion date is 15 Mar
+* Have a one ore more project ideas by 20 Feb
