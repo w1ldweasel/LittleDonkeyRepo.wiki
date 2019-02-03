@@ -11,6 +11,7 @@
 ## Exercise 2 - Change daystilxmas.py
 1. Start point is the daystilxmas.py module created in the previous Exercise 2
 1. Rename the module shoppingdays_till_xmas.py
+1. If you haven't already done this modify the code for the current date displayed format to NN MMM CCYY, e.g. 5 Feb 2019
 1. Add more code in order to calculate and show how much the user needs to save each month in order to reach a set target amount
 1. Add a user prompt to get them to enter the amount they are aiming to save 
 1. Calculate and display the required monthly amount that needs to be saved after the previous days to Christmas message, for example - 'You will need to start saving é[amount] each month to have é[target amount] for Christmas.'
