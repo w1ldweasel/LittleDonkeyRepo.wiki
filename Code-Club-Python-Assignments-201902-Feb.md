@@ -18,6 +18,7 @@
 
 **Notes**
 * Assume that the savings total needs to be read for the next Cyber Monday
+* The savings figures can be expressed in any currency but keep it consistent
 
 ***
 ## Exercise 3 - Improve game_numbers.py
@@ -36,4 +37,4 @@
 1. This should be something that builds upon and be more challenging than the exercises that you've undertaken
 
 **Notes**
-* Have a one ore more project ideas by 20 Feb
+* Have at least one project idea by 20 Feb
