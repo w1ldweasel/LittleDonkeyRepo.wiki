@@ -18,10 +18,11 @@
 ## Exercise 3 - Introduction to Graphs
 1. Review online introductions to creating graphs and displaying data on them e.g. https://matplotlib.org/tutorials/introductory/pyplot.html
 1. Carry out some of the exercises detailed in tutorials
-
+1. Create a new program file gradient.py
+1. Ask the user to enter values m and c where m is the gradient and c is the initial value
 
 **Notes**
-* This activity will be used to work with the files created in the previous game number exercise
+
 
 ***
 ## Exercise 4 - Personal project
