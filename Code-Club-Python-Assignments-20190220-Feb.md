@@ -4,7 +4,7 @@
 1. If the user enters an incorrect data, the program won't break but prompt for correct date to be entered
 
 **Notes**
-* If you have not completed them, review and work through the lessons presented in the 'Learning Python' and 'Python Essential Training' Lynda courses
+* This is optional, if you have not completed them, review and work through the lessons presented in the 'Learning Python' and 'Python Essential Training' Lynda courses
 
 ***
 ## Exercise 2 - Change shopping_days_till_xmas.py
