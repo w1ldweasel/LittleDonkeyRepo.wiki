@@ -20,8 +20,10 @@
 1. Carry out some of the exercises detailed in tutorials
 1. Create a new program file gradient.py
 1. Ask the user to enter values m and c where m is the gradient and c is the initial value
+1. Use these values to calculate the gradient using y = mx + c, where the x axis are discrete units, start point 0
 
 **Notes**
+* You have discretion on the final value of x, so that the 2 axes of the graph fits the screen
 
 
 ***
