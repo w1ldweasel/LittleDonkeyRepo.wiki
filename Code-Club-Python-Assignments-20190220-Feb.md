@@ -8,7 +8,7 @@
 
 ***
 ## Exercise 2 - Change shopping_days_till_xmas.py
-1. Add validation so that only correct numeric values 1 unit of currency is allowed
+1. Add validation so that only correct numeric values for valid base units and fractions of currency is allowed
 1. If the user enters an incorrect number, the program won't break but prompt for correct values to be entered
 
 **Notes**
