@@ -23,7 +23,7 @@ Test set up
 1. Clone this repo to your local machine 
 1. Access the file 'CodeClubMembers.txt
 1. Follow the text to add another line, associated with your first name, under the other name(s)
-1. Add a new file to the local repo, something like [your name].txt
+1. Add a new file to the local repo, something like [your name].txt, when you add changes this is known in GitHub terms as "staging"
 1. Commit all changes to your local repo
 1. check you're happy with your version changes by using the appropriate log command then push up to the remote master repo.
 
@@ -31,14 +31,23 @@ Test set up
 
 ## Python Setup
 
+You can use any python IDE or editor you like but the recommended one is Anaconda. Other users have tried different editors and by common consensus this is the one to go for
+
 https://www.anaconda.com/distribution/
 https://www.spyder-ide.org/
+
+You can also download Python core libraries yourself and interract wiht the command line interpreter but this is not necessary - https://www.python.org/downloads/
+
+The Spyder editor helps to keep you on the right track with auto-complete suggestions and correct indenting
 
 ***
 
 ## Getting Started
 
+This is the official Python resource for all things to do with using and understanding the language, some of us worked through the early tutorials for understanding the basics.  This would be optional.
 https://docs.python.org/3/tutorial/
+
+A couple of recommended tutorials are available on Lynda. The advised approach is to start with the "Learning Python" one.  Working through the first 4 exercises will pretty much give you the knowledge needed to do the first 3 sets of exercises.
 
 www.lynda.com:
 "Learning Python" and "Python Essential Training"
