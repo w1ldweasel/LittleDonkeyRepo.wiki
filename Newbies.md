@@ -1,6 +1,8 @@
+# ****Welcome
+
 ## GitHub Set Up
 
-One of the first things that needs to be done by a software change project is to set up a repository in order to manage the source code.  In a large team, this is to make it easier to track changes, perform rollbacks, version manage multiple, parallel developments/releases of the same codebase and avoid conflicts between different engineers and teams touching the same code. The Github site that you're reading this on has become one of the most widely used platforms for team's to do this, both on the public web and in internal enterprise Github repositories.
+One of the first things that needs to be done by a software change project is to set up a repository in order to manage the source code.  In a large team, this is to make it easier to track changes, perform rollbacks, manage parallel development/release versions of the same codebase and avoid conflicts between different engineers and teams touching the same code. The Github site that you're reading this on has become one of the most widely used platforms for teams to do this, both on the public web and in internally-hosted enterprise Github repositories.
 
 Create a free Github account - [https://github.com/join](https://github.com/join)
 
@@ -56,3 +58,7 @@ www.lynda.com:
 https://www.python.org/dev/peps/pep-0008/
 
 That should give you all you need to get started on the exercises linked to on the right.
+
+Hope you have fun learning Python and don't hesitate to ask any questions.
+
+Max Ng
