@@ -11,13 +11,10 @@ Online Guide - https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/com
 There are lots of different ways to do the same thing I’m afraid so you may get on better by doing rather than necessarily reading something I've written verbatim.  There are some ok Youtube tutorial for the basics:
 
 https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR&index=1
-
 https://www.youtube.com/watch?v=77W2JSL7-r8
-
 https://www.youtube.com/watch?v=SWYqp7iY_Tc  
 
 My preferred tutorial was the last one.
-
 
 Test set up
 1. Go to the root of this 'LittleDonkeyRepo' repo created by w1ldweasel'.  
@@ -28,7 +25,6 @@ Test set up
 1. Commit all changes to your local repo
 1. check you're happy with your version changes by using the appropriate log command then push up to the remote master repo.
 
-
 ***
 
 ## Python Setup
@@ -36,4 +32,11 @@ Test set up
 https://www.anaconda.com/distribution/
 https://www.spyder-ide.org/
 
+***
+
+## Getting Started
+
 https://docs.python.org/3/tutorial/
+
+www.lynda.com
+'Learning Python' and 'Python Essential Training' Lynda courses
