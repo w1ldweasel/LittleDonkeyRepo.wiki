@@ -1,4 +1,4 @@
-GitHub Set Up
+# GitHub Set Up
 
 Create a free Github account - [https://github.com/join](https://github.com/join)
 
@@ -25,3 +25,7 @@ Test set up
 1. Commit all changes to your local repo
 1. check you're happy with your version changes by using the appropriate log command then push up to the remote master repo.
 
+
+***
+
+Python Setup
