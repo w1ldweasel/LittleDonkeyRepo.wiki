@@ -1,4 +1,4 @@
-GitHub
+GitHub Set Up
 
 Create a free Github account - [https://github.com/join](https://github.com/join)
 
@@ -13,3 +13,15 @@ https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0o
 https://www.youtube.com/watch?v=77W2JSL7-r8
 
 https://www.youtube.com/watch?v=SWYqp7iY_Tc  
+
+My preferred tutorial was the last one.
+
+Test set up
+1. Go to the root of this 'LittleDonkeyRepo' repo created by w1ldweasel'.  
+1. Clone this repo to your local machine 
+1. Access the file 'CodeClubMembers.txt
+1. Follow the text to add another line, associated with your first name, under the other name(s)
+1. Add a new file to the local repo, something like [your name].txt
+1. Commit all changes to your local repo
+1. check you're happy with your version changes by using the appropriate log command then push up to the remote master repo.
+
