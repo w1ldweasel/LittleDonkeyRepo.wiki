@@ -39,4 +39,4 @@ https://www.spyder-ide.org/
 https://docs.python.org/3/tutorial/
 
 www.lynda.com
-'Learning Python' and 'Python Essential Training' Lynda courses
+"Learning Python" and "Python Essential Training"
