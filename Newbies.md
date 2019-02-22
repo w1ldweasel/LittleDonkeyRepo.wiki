@@ -54,10 +54,9 @@ https://docs.python.org/3/tutorial/
 ### Courses 
 A couple of recommended tutorials are available on Lynda. The advised approach is to start with the "Learning Python" one.  Working through the first 4 exercises will pretty much give you the knowledge needed to do the first 3 sets of exercises.
 
-www.lynda.com:
-"Learning Python" and "Python Essential Training"
+www.lynda.com - "Learning Python" and "Python Essential Training"
 
-Online W3School simple tutorials
+Online W3School examples and simple tutorials - https://www.w3schools.com/python/default.asp
 
 ### Python code format guide
 https://www.python.org/dev/peps/pep-0008/
