@@ -14,8 +14,6 @@ Current Windows version 2.20.1 - [https://git-scm.com/download/win](https://git-
 
 Also on this site are links to 3rd party Git GUIs for windows and the online Git handbook - [https://git-scm.com/book/en/v2.](https://git-scm.com/book/en/v2.)
 
-Online Guide - https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html
-
 There are lots of different ways to do the same thing I’m afraid so you may get on better by doing rather than necessarily reading something I've written verbatim.  There are some ok Youtube tutorial for the basics:
 
 * https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR&index=1
@@ -23,6 +21,8 @@ There are lots of different ways to do the same thing I’m afraid so you may ge
 * https://www.youtube.com/watch?v=SWYqp7iY_Tc  
 
 My preferred tutorial was the last one.
+
+Additional handy online Guide - https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html
 
 Test set up
 1. Go to the root of this 'LittleDonkeyRepo' repo created by w1ldweasel'.  
@@ -37,7 +37,7 @@ Test set up
 
 ## Python Setup
 
-You can use any python IDE or editor you like but the recommended one is Anaconda. Other users have tried different editors and by common consensus this is the one to go for
+You can use any python IDE or editor you like but the recommended one is spyder that comes with the Anaconda Python toolkit. Other users have tried different editors and by common consensus this is the one to go for
 
 * https://www.anaconda.com/distribution/
 * https://www.spyder-ide.org/
