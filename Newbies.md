@@ -1,4 +1,6 @@
-**# Welcome**
+# Welcome
+
+Welcome to the LittleDonkey Code club. These instructions should help you to get set up and make a stat on Python coding.
 
 ## GitHub Set Up
 
@@ -56,6 +58,9 @@ www.lynda.com:
 
 ### Python code format guide
 https://www.python.org/dev/peps/pep-0008/
+
+### Python Library reference
+Note this is for version 3.7.2, the latest production release at the time of writing - https://docs.python.org/3/library/
 
 That should give you all you need to get started on the exercises linked to on the right.
 
