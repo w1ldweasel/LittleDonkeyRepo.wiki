@@ -11,7 +11,9 @@ Online Guide - https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/com
 There are lots of different ways to do the same thing I’m afraid so you may get on better by doing rather than necessarily reading something I've written verbatim.  There are some ok Youtube tutorial for the basics:
 
 https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR&index=1
+
 https://www.youtube.com/watch?v=77W2JSL7-r8
+
 https://www.youtube.com/watch?v=SWYqp7iY_Tc  
 
 My preferred tutorial was the last one.
