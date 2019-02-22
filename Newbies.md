@@ -54,7 +54,7 @@ This is the official Python resource for all things to do with using and underst
 https://docs.python.org/3/tutorial/
 
 ### Courses 
-A couple of recommended tutorials are available on Lynda. The advised approach is to start with the "Learning Python" one.  Working through the first 4 exercises will pretty much give you the knowledge needed to do the first 3 sets of exercises.
+A couple of recommended online courses are available on Lynda. The advised approach is to start with the "Learning Python" one.  Working through the first 4 exercises will pretty much give you the knowledge needed to do the first 3 sets of exercises. Not everyone's completed Python Essential Training yet, the first person didn't give a complete thumbs up so I'll need to delve deeper.
 
 www.lynda.com - "Learning Python" and "Python Essential Training"
 
