@@ -12,11 +12,9 @@ Online Guide - https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/com
 
 There are lots of different ways to do the same thing I’m afraid so you may get on better by doing rather than necessarily reading something I've written verbatim.  There are some ok Youtube tutorial for the basics:
 
-https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR&index=1
-
-https://www.youtube.com/watch?v=77W2JSL7-r8
-
-https://www.youtube.com/watch?v=SWYqp7iY_Tc  
+* https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR&index=1
+* https://www.youtube.com/watch?v=77W2JSL7-r8
+* https://www.youtube.com/watch?v=SWYqp7iY_Tc  
 
 My preferred tutorial was the last one.
 
@@ -35,8 +33,8 @@ Test set up
 
 You can use any python IDE or editor you like but the recommended one is Anaconda. Other users have tried different editors and by common consensus this is the one to go for
 
-https://www.anaconda.com/distribution/
-https://www.spyder-ide.org/
+* https://www.anaconda.com/distribution/
+* https://www.spyder-ide.org/
 
 You can also download Python core libraries yourself and interract wiht the command line interpreter but this is not necessary - https://www.python.org/downloads/
 
