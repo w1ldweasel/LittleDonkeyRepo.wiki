@@ -8,7 +8,9 @@ One of the first things that needs to be done by a software change project is to
 
 Create a free Github account - [https://github.com/join](https://github.com/join)
 
-Download and install Git for windows, current version 2.20.1 - [https://git-scm.com/download/win](https://git-scm.com/download/win)
+Download and install Git for windows, linux and Mac OS X - https://git-scm.com/downloads
+
+Current Windows version 2.20.1 - [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
 Also on this page are links to 3rd party Git GUIs for windows and the online Git handbook - [https://git-scm.com/book/en/v2.](https://git-scm.com/book/en/v2.)
 
