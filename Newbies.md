@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the LittleDonkey Code club. These instructions should help you to get set up and make a stat on Python coding.
+Welcome to the LittleDonkey Code club. These instructions should help you to get set up and make a start on Python coding.
 
 ## GitHub Set Up
 
@@ -51,10 +51,13 @@ The Spyder editor helps to keep you on the right track with auto-complete sugges
 This is the official Python resource for all things to do with using and understanding the language, some of us worked through the early tutorials for understanding the basics.  This would be optional.
 https://docs.python.org/3/tutorial/
 
+### Courses 
 A couple of recommended tutorials are available on Lynda. The advised approach is to start with the "Learning Python" one.  Working through the first 4 exercises will pretty much give you the knowledge needed to do the first 3 sets of exercises.
 
 www.lynda.com:
 "Learning Python" and "Python Essential Training"
+
+Online W3School simple tutorials
 
 ### Python code format guide
 https://www.python.org/dev/peps/pep-0008/
@@ -62,7 +65,7 @@ https://www.python.org/dev/peps/pep-0008/
 ### Python Library reference
 Note this is for version 3.7.2, the latest production release at the time of writing - https://docs.python.org/3/library/
 
-That should give you all you need to get started on the exercises linked to on the right.
+That should give you all you need to get started on the exercises listed on the right hand side wiki links.
 
 Hope you have fun learning Python and don't hesitate to ask any questions.
 
