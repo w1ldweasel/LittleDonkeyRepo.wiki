@@ -1,6 +1,6 @@
 ## GitHub Set Up
 
-The first thing that needs to be done to manage any code project is to set up a repository in order to manage the source code.  In a large enterprise this is to make it easier to track changes, manage rollbacks, version manage multiple, parallel developments/releases of the same codebase and avoid conflicts between different engineers and teams touching the same codebase. The Github site that you're reading this on has become one of the most widely used platforms for team's to do this, both on the public web and in internal enterprise Github repositories.
+One of the first things that needs to be done by a software change project is to set up a repository in order to manage the source code.  In a large team, this is to make it easier to track changes, perform rollbacks, version manage multiple, parallel developments/releases of the same codebase and avoid conflicts between different engineers and teams touching the same code. The Github site that you're reading this on has become one of the most widely used platforms for team's to do this, both on the public web and in internal enterprise Github repositories.
 
 Create a free Github account - [https://github.com/join](https://github.com/join)
 
