@@ -12,7 +12,7 @@ Download and install Git for windows, linux and Mac OS X - https://git-scm.com/d
 
 Current Windows version 2.20.1 - [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
-Also on this page are links to 3rd party Git GUIs for windows and the online Git handbook - [https://git-scm.com/book/en/v2.](https://git-scm.com/book/en/v2.)
+Also on this site are links to 3rd party Git GUIs for windows and the online Git handbook - [https://git-scm.com/book/en/v2.](https://git-scm.com/book/en/v2.)
 
 Online Guide - https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html
 
