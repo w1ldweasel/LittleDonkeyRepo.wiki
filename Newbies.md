@@ -1,5 +1,7 @@
 ## GitHub Set Up
 
+The first thing that needs to be done to manage any code project is to set up a repository in order to manage the source code.  In a large enterprise this is to make it easier to track changes, manage rollbacks, version manage multiple, parallel developments/releases of the same codebase and avoid conflicts between different engineers and teams touching the same codebase. The Github site that you're reading this on has become one of the most widely used platforms for team's to do this, both on the public web and in internal enterprise Github repositories.
+
 Create a free Github account - [https://github.com/join](https://github.com/join)
 
 Download and install Git for windows, current version 2.20.1 - [https://git-scm.com/download/win](https://git-scm.com/download/win)
@@ -51,3 +53,6 @@ A couple of recommended tutorials are available on Lynda. The advised approach i
 
 www.lynda.com:
 "Learning Python" and "Python Essential Training"
+
+### Python code format guide
+https://www.python.org/dev/peps/pep-0008/
