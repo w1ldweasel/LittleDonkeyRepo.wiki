@@ -55,4 +55,4 @@ www.lynda.com:
 ### Python code format guide
 https://www.python.org/dev/peps/pep-0008/
 
-That should give you all you need to get started on the exercises linked on the right
+That should give you all you need to get started on the exercises linked to on the right.
