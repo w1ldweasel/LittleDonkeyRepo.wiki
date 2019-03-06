@@ -1,2 +1,2 @@
-# Text to ASCII Art Generator
+## Text to ASCII Art Generator
 patorjk.com/software/taag/
