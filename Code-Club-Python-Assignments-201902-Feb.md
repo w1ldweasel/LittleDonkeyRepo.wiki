@@ -26,7 +26,7 @@
 1. Simplify the message to the user to ask for one type of case only 'l' or 'e' / 'L' or 'E'. If they use a different case for these letters the program can handle it and recognise the user selection. 
 1. Add input validation so that the user entering different letters from 'l' or 'e' or your quit letter does not break the program
 1. For each set of number generated ask the user if they want to save it to file
-1. When the response is 'Y' or 'y' add the current date and that number set as a new line to a file 'lotto_numbers.txt' for lotto or 'euro_numbers.txt' for the euromillions game.
+1. When the response is 'Y' or 'y' add the current date and the numbers as a new line to a file 'lotto_numbers.txt' for lotto or 'euro_numbers.txt' for the euromillions game.
 
 **Notes**
 * Set up different files, one for lotto and one for euromillions
